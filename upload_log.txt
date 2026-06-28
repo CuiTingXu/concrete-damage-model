@@ -1,0 +1,52 @@
+Initialized empty Git repository in F:/TRAE/Trae_international/projects_2026/01/1-6-3167101849103273488_260_matlab_shuzhifenxi/ed1/.git/
+warning: in the working copy of 'upload_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main (root-commit) e67a77c] Initial commit
+ 43 files changed, 4212 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 enhanced_features.txt
+ create mode 100644 figure1_angle_vs_time.png
+ create mode 100644 figure2_omega_vs_time.png
+ create mode 100644 figure3_phase_diagrams.png
+ create mode 100644 figure4_energy_analysis.png
+ create mode 100644 figure5_pendulum_positions.png
+ create mode 100644 figure6_different_initial_angles.png
+ create mode 100644 figure7_error_analysis.png
+ create mode 100644 figure8_phase_space_density.png
+ create mode 100644 figure9_periodicity_analysis.png
+ create mode 100644 generate_clean_word_documents.py
+ create mode 100644 generate_complete_paper.py
+ create mode 100644 generate_final_word_documents.py
+ create mode 100644 generate_professional_paper_with_toc.py
+ create mode 100644 generate_proper_word_documents.py
+ create mode 100644 generate_properly_formatted_paper.py
+ create mode 100644 generate_word_documents.py
+ create mode 100644 pendulum_abstract.txt
+ create mode 100644 pendulum_research_paper.txt
+ create mode 100644 pendulum_simulation.m
+ create mode 100644 python_pendulum_abstract.txt
+ create mode 100644 python_pendulum_research_paper.txt
+ create mode 100644 python_pendulum_simulation.py
+ create mode 100644 python_usage_instructions.txt
+ create mode 100644 submission_instructions.txt
+ create mode 100644 upload_log.txt
+ create mode 100644 usage_instructions.txt
+ create mode 100644 【排版结果】单摆数值分析论文_完整版.docx
+ create mode 100644 【排版结果】单摆数值分析论文_规范版.docx
+ create mode 100644 单摆数值分析摘要.docx
+ create mode 100644 单摆数值分析摘要_最终版.docx
+ create mode 100644 单摆数值分析摘要_格式_corrected.docx
+ create mode 100644 单摆数值分析摘要_规范版.docx
+ create mode 100644 单摆数值分析论文.docx
+ create mode 100644 单摆数值分析论文_专业版.docx
+ create mode 100644 单摆数值分析论文_完整版.docx
+ create mode 100644 单摆数值分析论文_排版规范版.docx
+ create mode 100644 单摆数值分析论文_最终版.docx
+ create mode 100644 单摆数值分析论文_格式_corrected.docx
+ create mode 100644 单摆数值分析论文_规范版.docx
+ create mode 100644 新建文本文档.txt
+To https://github.com/CuiTingXu/1-6-3167101849103273488_260_matlab_shuzhifenxi.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+  OK: https://github.com/CuiTingXu/1-6-3167101849103273488_260_matlab_shuzhifenxi 
+[19:11:40.97] Processing: 1-7-4994155260184101531_240_xiaoxuesheng 

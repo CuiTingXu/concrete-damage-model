@@ -1,0 +1,45 @@
+Python单摆数值分析程序使用说明
+
+1. 运行环境要求：
+   - Python 3.6或更高版本
+   - 需要安装以下库：
+     * numpy
+     * matplotlib
+
+2. 安装依赖库：
+   pip install numpy matplotlib
+
+3. 运行主程序：
+   在命令行中输入：
+   python python_pendulum_simulation.py
+
+4. 程序功能：
+   - 使用三种数值方法求解单摆方程：四阶龙格-库塔法、欧拉法、改进欧拉法
+   - 生成包含9个子图的综合分析图
+   - 自动保存9个单独的图形文件（高分辨率PNG格式）
+
+5. 参数设置：
+   可以在main()函数中修改以下参数：
+   - g: 重力加速度 (m/s^2)
+   - L: 摆长 (m)
+   - theta0: 初始角度 (弧度)
+   - omega0: 初始角速度 (弧度/秒)
+   - t_end: 仿真结束时间 (秒)
+   - dt: 时间步长 (秒)
+
+6. 输出文件：
+   程序会自动保存以下9个单独的图形文件（高分辨率PNG格式）：
+   - python_figure1_angle_vs_time.png: 角度随时间变化
+   - python_figure2_omega_vs_time.png: 角速度随时间变化
+   - python_figure3_phase_diagrams.png: 不同数值方法的相图比较
+   - python_figure4_energy_analysis.png: 能量变化分析
+   - python_figure5_pendulum_positions.png: 摆的位置序列
+   - python_figure6_different_initial_angles.png: 不同初始角度的相图比较
+   - python_figure7_error_analysis.png: 数值误差分析
+   - python_figure8_phase_space_density.png: 相空间轨迹密度
+   - python_figure9_periodicity_analysis.png: 周期性分析
+   - python_comprehensive_analysis.png: 包含所有分析的综合图
+
+7. 注意事项：
+   - 确保已安装必要的Python库
+   - 运行前可调整参数以观察不同条件下的系统行为

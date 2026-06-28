@@ -1,0 +1,35 @@
+单摆数值分析程序使用说明
+
+1. 运行主程序：
+   在MATLAB命令窗口中输入：
+   >> pendulum_simulation
+
+2. 程序功能：
+   - 使用三种数值方法求解单摆方程：四阶龙格-库塔法、欧拉法、改进欧拉法
+   - 生成包含9个子图的综合分析图
+   - 自动保存9个单独的图形文件（PNG格式，高分辨率）
+
+3. 参数设置：
+   可以在程序开头修改以下参数：
+   - g: 重力加速度 (m/s^2)
+   - L: 摆长 (m)
+   - theta0: 初始角度 (弧度)
+   - omega0_init: 初始角速度 (弧度/秒)
+   - t_end: 仿真结束时间 (秒)
+   - dt: 时间步长 (秒)
+
+4. 输出文件：
+   - 程序会自动保存以下9个单独的图形文件（高分辨率PNG格式）：
+   - figure1_angle_vs_time.png: 角度随时间变化
+   - figure2_omega_vs_time.png: 角速度随时间变化
+   - figure3_phase_diagrams.png: 不同数值方法的相图比较
+   - figure4_energy_analysis.png: 能量变化分析
+   - figure5_pendulum_positions.png: 摆的位置序列
+   - figure6_different_initial_angles.png: 不同初始角度的相图比较
+   - figure7_error_analysis.png: 数值误差分析
+   - figure8_phase_space_density.png: 相空间轨迹密度
+   - figure9_periodicity_analysis.png: 周期性分析
+
+5. 注意事项：
+   - 确保MATLAB路径包含程序所在目录
+   - 运行前可调整参数以观察不同条件下的系统行为
